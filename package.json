@@ -1,0 +1,15 @@
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "description": "Laboratory work 1: basic Electron application",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  },
+  "keywords": ["electron", "lab"],
+  "author": "",
+  "license": "MIT"
+}

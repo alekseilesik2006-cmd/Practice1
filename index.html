@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electron Lab 1</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Базовое приложение Electron</h1>
+    <p>Лабораторная работа №1: базовая концепция фреймворка Electron.</p>
+
+    <section class="card">
+      <h2>Проверка работы</h2>
+      <p id="status">Приложение запущено успешно.</p>
+      <button id="infoButton">Показать информацию</button>
+      <pre id="info"></pre>
+    </section>
+  </main>
+  <script src="src/renderer.js"></script>
+</body>
+</html>
